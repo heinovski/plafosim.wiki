@@ -1,1 +1,1 @@
-Welcome to the plafosim wiki!
+Here, you can find a list of upcoming changes and features:
